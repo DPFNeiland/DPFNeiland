@@ -19,13 +19,6 @@ I also have a repository with logic and algorithm training for programming compe
 - I need to find a gym =(
 - 40° HUNTER X HUNTER???
 
-# S
-## T
-### A
-#### I
-##### R
-###### S
-
 <!--
 **DPFNeiland/DPFNeiland** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
