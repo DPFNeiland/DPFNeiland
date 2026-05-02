@@ -1,4 +1,4 @@
-## Hiiiiiiiiiiiiiiiiii 👋
+## Hiiiiiiiiiiiiiiiiii
 
 I'm Neiland, a backend developer based in Brazil © 🇧🇷
 
