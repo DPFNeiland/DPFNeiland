@@ -1,33 +1,42 @@
-## Hiiiiiiiiiiiiiiiiii
+# Hi, I'm Rodrigo Neiland 👋
 
-I'm Neiland, a backend developer based in Brazil © 🇧🇷
-Whenever I have an idea, I immediately start thinking about how to turn it into code.
+Data Science and Business undergraduate at ESPM, focused on building data-driven products and reliable backend systems.
 
-My main technology is Spring Boot, but i also code for fun in Python and C++ - especially for programming contests. 
+I work at the intersection of **Data Science, Data Engineering and Software Engineering**, using data analysis, forecasting, APIs and automation to solve practical problems.
 
-My recent work has been with Spring Boot (check the pinned project below). 
-There are still many ideas I want to implement and improve.
-I also have a repository with logic and algorithm training for programming competitions (SBC) in Python and C++.
+## Highlights
 
-(Future NestJS projects coming soon... I'm just busy building things!) =))))))))) 
+* 🥇 Datathon winner at ESPM with a demand forecasting and inventory optimization solution
+* 💻 Backend development with Java, Spring Boot, SQL and Docker
+* 📊 Experience with data pipelines, analytics and operational dashboards
+* 🧠 Competitive programming student, preparing for the Brazilian ICPC/Maratona SBC circuit
+* 🎓 Recognized as an Outstanding Student during both semesters of my first academic year
 
----
+## Selected Projects
 
-- I'm good at solving Rubik's Cubes.
-- I need to find a gym =(
-- 40° HUNTER X HUNTER???
+| Project                                                                                        | Description                                                                                                           | Technologies                          |
+| ---------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- | ------------------------------------- |
+| [Demand Forecasting & Inventory Optimization](https://github.com/DPFNeiland/HackathonPrevisao) | Forecasting and inventory policy pipeline designed to improve service level while reducing average inventory capital. | Python, pandas, NumPy, pytest         |
+| [Course Platform API](https://github.com/DPFNeiland/Sandra-X-Andreia)                          | Full-stack educational platform with authentication, subscriptions, gamification and role-based access control.       | Java, Spring Boot, PostgreSQL, Docker |
+| [Occupancy Monitoring Dashboard](https://github.com/tech-espm/inter-3sem-2026-ananditos)       | System for monitoring anonymous people-flow data, occupancy levels, peak hours and operational alerts.                | JavaScript, MySQL, Chart.js           |
+| [Libras Technology Dictionary](https://github.com/DPFNeiland/siteLibrasESPM)                   | Accessible web dictionary for technology terms with explanations and demonstrations in Brazilian Sign Language.       | React, TypeScript, Vite               |
+| [Competitive Programming](https://github.com/DPFNeiland/Python-Competitive-Grind)              | Algorithms, data structures and solutions developed for OBI, Maratona SBC and online judges.                          | Python, C++                           |
 
-<!--
-**DPFNeiland/DPFNeiland** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Technical Focus
 
-Here are some ideas to get you started:
+* **Data:** Python, pandas, NumPy, data validation, forecasting and exploratory analysis
+* **Backend:** Java, Spring Boot, REST APIs, Spring Security, JPA and Maven
+* **Databases:** PostgreSQL, MySQL and relational modeling
+* **Engineering:** Docker, Git, GitHub Actions, automated testing and code review
+* **Algorithms:** Data structures, graph algorithms, dynamic programming and competitive programming
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Working On
+
+* Improving forecasting and inventory optimization models
+* Building reproducible data pipelines
+* Developing secure backend APIs
+* Training for Brazilian programming competitions
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/rodrigo-neiland-930011267/) · [GitHub](https://github.com/DPFNeiland)
