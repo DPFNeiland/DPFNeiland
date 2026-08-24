@@ -16,11 +16,11 @@ I work at the intersection of **Data Science, Data Engineering and Software Engi
 
 | Project                                                                                        | Description                                                                                                           | Technologies                          |
 | ---------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- | ------------------------------------- |
-| [Demand Forecasting & Inventory Optimization](https://github.com/DPFNeiland/HackathonPrevisao) | Forecasting and inventory policy pipeline designed to improve service level while reducing average inventory capital. | Python, pandas, NumPy, pytest         |
-| [Course Platform API](https://github.com/DPFNeiland/Sandra-X-Andreia)                          | Full-stack educational platform with authentication, subscriptions, gamification and role-based access control.       | Java, Spring Boot, PostgreSQL, Docker |
+| [Demand Forecasting & Inventory Optimization](https://github.com/DPFNeiland/demand-forecasting-inventory-optimization) | Forecasting and inventory policy pipeline designed to improve service level while reducing average inventory capital. | Python, pandas, NumPy, pytest         |
+| [Course Platform API](https://github.com/DPFNeiland/course-platform-api)                          | Full-stack educational platform with authentication, subscriptions, gamification and role-based access control.       | Java, Spring Boot, PostgreSQL, Docker |
 | [Occupancy Monitoring Dashboard](https://github.com/tech-espm/inter-3sem-2026-ananditos)       | System for monitoring anonymous people-flow data, occupancy levels, peak hours and operational alerts.                | JavaScript, MySQL, Chart.js           |
 | [Libras Technology Dictionary](https://github.com/DPFNeiland/siteLibrasESPM)                   | Accessible web dictionary for technology terms with explanations and demonstrations in Brazilian Sign Language.       | React, TypeScript, Vite               |
-| [Competitive Programming](https://github.com/DPFNeiland/Python-Competitive-Grind)              | Algorithms, data structures and solutions developed for OBI, Maratona SBC and online judges.                          | Python, C++                           |
+| [Competitive Programming](https://github.com/DPFNeiland/competitive-programming)              | Algorithms, data structures and solutions developed for OBI, Maratona SBC and online judges.                          | Python, C++                           |
 
 ## Technical Focus
 
