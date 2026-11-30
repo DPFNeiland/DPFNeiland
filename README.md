@@ -37,6 +37,7 @@ I work across **Data Science, Data Engineering and Software Engineering**, using
 | [Libras Technology Dictionary](https://github.com/DPFNeiland/siteLibrasESPM) | Accessible glossary of technology terms in Brazilian Sign Language, with search and visual explanations. | React, TypeScript, Vite |
 | [Competitive Programming](https://github.com/DPFNeiland/competitive-programming) | Solutions and study notes covering algorithms, data structures and programming contests. | C++, Python |
 | [ESPM Programming Contest Study Group](https://github.com/DPFNeiland/Estudos-Maratona-de-Programacao-ESPM) | Study materials and practice paths for students preparing for programming contests. | C++, Python |
+| [Falta](https://github.com/DPFNeiland/Falta) | A free web app that helps students track class absences, monitor attendance limits and understand how many classes they can miss without exceeding the course threshold. | JavaScript, HTML, CSS |
 
 ## Technical focus
 
