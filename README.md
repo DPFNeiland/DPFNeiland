@@ -1,43 +1,58 @@
-# Hi, I'm Rodrigo Neiland 👋
+<h1 align="center">Hi, I'm Rodrigo Neiland 👋</h1>
 
-Data Science and Business undergraduate at ESPM, focused on building data-driven products and reliable backend systems.
+<p align="center">
+  Data Science and Business undergraduate at ESPM
+</p>
 
-I work at the intersection of **Data Science, Data Engineering and Software Engineering**, using data analysis, forecasting, APIs and automation to solve practical problems.
+<p align="center">
+  <a href="https://www.linkedin.com/in/rodrigo-neiland-930011267/">LinkedIn</a>
+  ·
+  <a href="https://github.com/DPFNeiland">GitHub</a>
+</p>
+
+---
+
+## About me
+
+I'm an undergraduate student in **Data Science and Business at ESPM**, interested in building data-driven products and reliable software.
+
+I work across **Data Science, Data Engineering and Software Engineering**, using data analysis, forecasting, APIs and automation to solve practical problems. My current focus is on **Python, SQL, Java, Spring Boot and C++**.
 
 ## Highlights
 
-* 🥇 Datathon winner at ESPM with a demand forecasting and inventory optimization solution
-* 💻 Backend development with Java, Spring Boot, SQL and Docker
-* 📊 Experience with data pipelines, analytics and operational dashboards
-* 🧠 Competitive programming student, preparing for the Brazilian ICPC/Maratona SBC circuit
-* 🎓 Recognized as an Outstanding Student during both semesters of my first academic year
+- 🥇 **ESPM Datathon winner** with a demand forecasting and inventory optimization solution
+- 🧭 **Tech Lead and Scrum Master** for MAESTRO, an AI governance platform developed with a multidisciplinary team
+- 💻 Experience building backend APIs, data pipelines and operational dashboards
+- 🏅 Recognized as an **Outstanding Student** during both semesters of my first academic year
+- ♟️ Competitive programming student, with experience in OBI and the Brazilian programming contest circuit
 
-## Selected Projects
+## Selected projects
 
-| Project                                                                                        | Description                                                                                                           | Technologies                          |
-| ---------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- | ------------------------------------- |
-| [Demand Forecasting & Inventory Optimization](https://github.com/DPFNeiland/demand-forecasting-inventory-optimization) | Forecasting and inventory policy pipeline designed to improve service level while reducing average inventory capital. | Python, pandas, NumPy, pytest         |
-| [Service Price Prediction](https://github.com/ihagonunes/ml-price-prediction) | End-to-end pipeline for data ingestion, validation, temporal analysis and price prediction by service category. | Python, pandas, scikit-learn, TimeSeriesSplit |
-| [Course Platform API](https://github.com/DPFNeiland/course-platform-api)                          | Full-stack educational platform with authentication, subscriptions, gamification and role-based access control.       | Java, Spring Boot, PostgreSQL, Docker |
-| [Occupancy Monitoring Dashboard](https://github.com/tech-espm/inter-3sem-2026-ananditos)       | System for monitoring anonymous people-flow data, occupancy levels, peak hours and operational alerts.                | JavaScript, MySQL, Chart.js           |
-| [Libras Technology Dictionary](https://github.com/DPFNeiland/siteLibrasESPM)                   | Accessible web dictionary for technology terms with explanations and demonstrations in Brazilian Sign Language.       | React, TypeScript, Vite               |
-| [Competitive Programming](https://github.com/DPFNeiland/competitive-programming)              | Algorithms, data structures and solutions developed for OBI, Maratona SBC and online judges.                          | Python, C++                           |
+| Project | Description | Technologies |
+|---|---|---|
+| [Demand Forecasting & Inventory Optimization](https://github.com/DPFNeiland/demand-forecasting-inventory-optimization) | Datathon-winning project that combines demand forecasting and replenishment simulations to support inventory decisions. | Python, pandas, NumPy, pytest |
+| [MAESTRO](https://github.com/DPFNeiland/Maestro) | AI governance platform for monitoring organizational AI usage, costs, productivity and risks. | Java, Spring Boot, PostgreSQL, React, TypeScript, Node.js |
+| [Course Platform API](https://github.com/DPFNeiland/course-platform-api) | Backend API for an educational platform, with authentication, role-based access and course management. | Java, Spring Boot, PostgreSQL, Docker |
+| [Libras Technology Dictionary](https://github.com/DPFNeiland/siteLibrasESPM) | Accessible glossary of technology terms in Brazilian Sign Language, with search and visual explanations. | React, TypeScript, Vite |
+| [Competitive Programming](https://github.com/DPFNeiland/competitive-programming) | Solutions and study notes covering algorithms, data structures and programming contests. | C++, Python |
+| [ESPM Programming Contest Study Group](https://github.com/DPFNeiland/Estudos-Maratona-de-Programacao-ESPM) | Study materials and practice paths for students preparing for programming contests. | C++, Python |
 
-## Technical Focus
+## Technical focus
 
-* **Data:** Python, pandas, NumPy, data validation, forecasting and exploratory analysis
-* **Backend:** Java, Spring Boot, REST APIs, Spring Security, JPA and Maven
-* **Databases:** PostgreSQL, MySQL and relational modeling
-* **Engineering:** Docker, Git, GitHub Actions, automated testing and code review
-* **Algorithms:** Data structures, graph algorithms, dynamic programming and competitive programming
+- **Data Science:** Python, pandas, NumPy, exploratory data analysis, forecasting and simulation
+- **Backend:** Java, Spring Boot, REST APIs, Spring Security and JPA
+- **Databases:** SQL, PostgreSQL, MySQL and relational modeling
+- **Engineering:** Git, Docker, automated testing and CI/CD
+- **Algorithms:** C++, data structures, graph algorithms and dynamic programming
 
-## Currently Working On
+## Currently working on
 
-* Improving forecasting and inventory optimization models
-* Building reproducible data pipelines
-* Developing secure backend APIs
-* Training for Brazilian programming competitions
+- Improving demand forecasting and inventory optimization projects
+- Building data pipelines and analytical features for MAESTRO
+- Developing secure backend APIs with Java and Spring Boot
+- Practicing C++ and algorithms for programming competitions
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/rodrigo-neiland-930011267/) · [GitHub](https://github.com/DPFNeiland)
+- [LinkedIn](https://www.linkedin.com/in/rodrigo-neiland-930011267/)
+- [GitHub](https://github.com/DPFNeiland)
